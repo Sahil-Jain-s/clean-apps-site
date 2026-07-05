@@ -1,33 +1,17 @@
-# CleanApps Legal
+# CleanApps
 
-Static GitHub Pages site for CleanApps legal pages.
+Public site for CleanApps legal pages and app policy documents.
 
-## Pages
+## Privacy Policies
 
-- `sudoku-privacy-policy.html`: Privacy policy for Clean Sudoku.
+- [Clean Sudoku Privacy Policy](https://privacy.cleanapps.dev/sudoku-privacy-policy.html)
 
-## GitHub Pages Setup
+## About
 
-1. Create a public GitHub repository named `cleanapps-legal`.
-2. Push this repository to `main`.
-3. In GitHub, go to repository Settings -> Pages.
-4. Set Source to `Deploy from a branch`.
-5. Set Branch to `main` and folder to `/root`.
-6. Confirm the custom domain is `privacy.cleanapps.dev`.
-7. Enable `Enforce HTTPS` once GitHub allows it.
+CleanApps builds simple, focused apps with a privacy-first approach. This site
+hosts public policy pages for apps published under the CleanApps brand.
 
-## DNS
+## Maintainers
 
-Create this DNS record at the domain provider:
-
-```text
-Type: CNAME
-Name/Host: privacy
-Value/Target: YOUR_GITHUB_USERNAME.github.io
-```
-
-Use this Play Console privacy policy URL:
-
-```text
-https://privacy.cleanapps.dev/sudoku-privacy-policy.html
-```
+This site is published with GitHub Pages from the `main` branch and uses the
+custom domain `privacy.cleanapps.dev`.
