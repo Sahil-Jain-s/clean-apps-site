@@ -5,6 +5,7 @@ Public site for CleanApps legal pages and app policy documents.
 ## Privacy Policies
 
 - [Clean Sudoku Privacy Policy](https://privacy.cleanapps.dev/sudoku-privacy-policy.html)
+- [Memory Arena: Cards Privacy Policy](https://privacy.cleanapps.dev/memory-arena-privacy-policy.html)
 
 ## About
 

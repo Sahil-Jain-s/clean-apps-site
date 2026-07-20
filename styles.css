@@ -93,6 +93,24 @@ p {
   background: var(--brand-dark);
 }
 
+.button.secondary {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--brand);
+}
+
+.button.secondary:focus,
+.button.secondary:hover {
+  border-color: var(--brand);
+  background: #eef8f5;
+}
+
+.policy-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .document {
   width: min(100%, 760px);
   margin: 0 auto;
